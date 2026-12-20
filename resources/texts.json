@@ -1,0 +1,523 @@
+{
+  "ui": {
+    "window_title": "Jaką grę planszową kupić?",
+    "next": "Dalej",
+    "restart": "Od nowa",
+    "result_header": "Polecane gry:",
+    "no_result": "Nie znaleziono gry pasującej do odpowiedzi."
+  },
+  "questions": {
+    "game-type": {
+      "text": "Chcę kupić grę! Jakiego rodzaju gry szukasz?",
+      "answers": {
+        "strategy-game": "Gry strategicznej",
+        "wargame": "Gry wojennej (wargame)"
+      }
+    },
+    "theme-matters": {
+      "text": "Czy tematyka gry ma dla Ciebie znaczenie?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "favorite-theme": {
+      "text": "Jaka jest Twoja ulubiona tematyka?",
+      "answers": {
+        "fantasy": "Fantasy",
+        "science-fiction": "Science fiction",
+        "horror": "Horror",
+        "city-building": "Budowanie miast"
+      }
+    },
+    "most-important": {
+      "text": "Co jest dla Ciebie najważniejsze?",
+      "answers": {
+        "good-mechanics": "Dobra mechanika jest ważniejsza niż tematyka",
+        "playing-with-non-gamers": "Gram z osobami, które nie grają w gry"
+      }
+    },
+
+    "wargame-players": {
+      "text": "Dla ilu graczy ma być gra?",
+      "answers": { "just-me": "Tylko dla mnie", "two-or-more": "Dla 2 lub więcej osób" }
+    },
+    "solo-wargame-setting": {
+      "text": "Jakie realia Cię interesują? (możesz wybrać kilka)",
+      "answers": {
+        "historic-battles": "Historyczne bitwy",
+        "modern-air-support": "Współczesne wsparcie lotnicze",
+        "science-fiction": "Science fiction"
+      }
+    },
+    "wargaming-experience": {
+      "text": "Czy masz doświadczenie z grami wojennymi?",
+      "answers": { "new-to-me": "Nie, to dla mnie coś nowego", "yes": "Tak" }
+    },
+    "risk-fan": {
+      "text": "Czy jesteś fanem gry Ryzyko (Risk)?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "history-or-fantasy": {
+      "text": "Historia świata czy high fantasy?",
+      "answers": { "world-history": "Historia świata", "high-fantasy": "High fantasy" }
+    },
+    "roman-legions": {
+      "text": "Chcesz dowodzić rzymskimi legionami?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "nineteenth-century": {
+      "text": "Może prowadzenie XIX-wiecznych linii bojowych?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "world-war-two": {
+      "text": "A może II wojna światowa?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "combat-resolution": {
+      "text": "Walka oparta na kościach czy na kartach?",
+      "answers": { "dice": "Na kościach – rzucamy!", "cards": "Na kartach – tasujemy!" }
+    },
+    "modern-warfare": {
+      "text": "W takim razie współczesne działania wojenne?",
+      "answers": { "yes": "Tak, lubię bieżące wydarzenia", "no": "Nie, mam dość prawdziwych wojen" }
+    },
+    "alternative-setting": {
+      "text": "Science fiction czy historia alternatywna?",
+      "answers": { "alternate-history": "Historia alternatywna", "science-fiction": "Science fiction" }
+    },
+    "strategy-scale": {
+      "text": "Taktyczne potyczki figurkami czy strategia na dużą skalę?",
+      "answers": { "strategic": "Strategia na dużą skalę", "tactical": "Taktyczne potyczki" }
+    },
+    "sci-fi-combat": {
+      "text": "Statki kosmiczne czy gigantyczne roboty?",
+      "answers": { "space-ships": "Statki kosmiczne", "giant-robots": "Gigantyczne roboty" }
+    },
+
+    "dungeon-crawl": {
+      "text": "Chcesz przygody w lochach (dungeon crawl)?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "serious-dungeon": {
+      "text": "Poważnej przygody?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "dungeon-players": {
+      "text": "Ilu będzie graczy?",
+      "answers": { "two": "Tylko my dwoje", "more-than-two": "Więcej niż dwoje" }
+    },
+    "two-player-style": {
+      "text": "Wolisz zmiażdżyć przeciwnika czy go wymanewrować?",
+      "answers": { "fight": "Walczyć", "maneuver": "Manewrować" }
+    },
+    "play-mode": {
+      "text": "Gra kooperacyjna czy rywalizacyjna?",
+      "answers": { "cooperative": "Kooperacyjna", "competitive": "Rywalizacyjna" }
+    },
+    "playing-with-kids": {
+      "text": "Czy grasz z dziećmi?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "campaign": {
+      "text": "Chcesz grać w kampanię?",
+      "answers": { "yes": "Tak", "one-game": "Nie, wystarczy jedna partia" }
+    },
+    "manage-dungeon": {
+      "text": "A może zarządzanie własnym lochem?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "questing": {
+      "text": "Chcesz wyruszać na wyprawy (questy)?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "questing-style": {
+      "text": "Rywalizacja czy współpraca?",
+      "answers": {
+        "competitive": "Rywalizacja",
+        "cooperative-with-backstabbing": "Współpraca – o ile mogę wbić komuś nóż w plecy",
+        "cooperative": "Współpraca"
+      }
+    },
+    "random-events": {
+      "text": "Przeszkadza Ci, gdy losowe zdarzenia mogą Cię pokonać?",
+      "answers": {
+        "strategy-matters": "Tak, liczy się strategia",
+        "experience-counts": "Nie, liczą się wrażenia"
+      }
+    },
+    "storytelling": {
+      "text": "Czy ważne jest opowiadanie historii?",
+      "answers": { "yes": "Tak", "no": "Nie tak bardzo jak walka!" }
+    },
+    "game-format": {
+      "text": "Gra planszowa czy karciana?",
+      "answers": { "board-game": "Planszowa", "card-game": "Karciana" }
+    },
+    "deckbuilder": {
+      "text": "Lubisz gry, w których budujesz własną talię (deckbuildery)?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "lord-of-the-rings-fan": {
+      "text": "Jesteś fanem Władcy Pierścieni?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "castle-defense": {
+      "text": "Co powiesz na obronę zamku?",
+      "answers": { "yes": "Brzmi świetnie!", "no": "Nie dla mnie" }
+    },
+    "fantasy-conquest": {
+      "text": "Podbój świata fantasy?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "game-length": {
+      "text": "Ile czasu chcesz poświęcić na partię?",
+      "answers": { "long": "Dużo – mamy cały dzień", "short": "Niewiele – chcę coś szybkiego" }
+    },
+    "everyday-life": {
+      "text": "Codzienne życie, co? Co Cię interesuje? (możesz wybrać kilka)",
+      "answers": {
+        "running-a-business": "Prowadzenie biznesu",
+        "relaxing-after-work": "Relaks po pracy",
+        "annihilating-business-rivals": "Unicestwianie konkurencji"
+      }
+    },
+
+    "star-wars-fan": {
+      "text": "Jesteś fanem Gwiezdnych Wojen?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "star-wars-style": {
+      "text": "Wielka przygoda czy taktyczna walka w kosmosie?",
+      "answers": { "grand-adventure": "Przygoda", "space-combat": "Piu! Piu! – walka w kosmosie" }
+    },
+    "star-trek-fan": {
+      "text": "W takim razie Star Trek?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "battlestar-galactica-fan": {
+      "text": "Battlestar Galactica?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "four-x": {
+      "text": "Odkrywanie, ekspansja, eksploatacja i eksterminacja (4X)?",
+      "answers": { "yes": "Oczywiście!", "no": "To nie w porządku!" }
+    },
+    "alien-race": {
+      "text": "Co powiesz na wcielenie się w rasę obcych?",
+      "answers": { "yes": "Brzmi fajnie", "no": "Raczej nie" }
+    },
+    "alien-battleground": {
+      "text": "Gdzie chcesz toczyć bitwy? (możesz wybrać kilka)",
+      "answers": {
+        "in-space": "W kosmosie",
+        "galactic-centre": "O centrum galaktyki",
+        "for-earth": "O Ziemię!"
+      }
+    },
+    "living-card-game": {
+      "text": "Gra karciana typu LCG (Living Card Game)?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "sci-fi-role": {
+      "text": "Skoro nie obcy, to kim chcesz być?",
+      "answers": {
+        "athlete": "Sportowcem",
+        "galactic-corporation": "Galaktyczną korporacją",
+        "space-crew": "Załogą statku na misji",
+        "merchant": "Kupcem"
+      }
+    },
+    "crew-success": {
+      "text": "Jak chcesz osiągnąć sukces?",
+      "answers": {
+        "high-speed-planning": "Współpraca i planowanie pod presją czasu",
+        "dexterity": "Współpraca i zręczność"
+      }
+    },
+    "merchant-attitude": {
+      "text": "Kupiec? Na serio?",
+      "answers": {
+        "serious-business": "To poważny interes",
+        "just-a-giggle": "Nie, chcemy się tylko pośmiać"
+      }
+    },
+
+    "favorite-monster": {
+      "text": "Jaki jest Twój ulubiony potwór?",
+      "answers": {
+        "zombies": "Zombie",
+        "cthulhu": "Cthulhu",
+        "classic-movie-monsters": "Klasyczne potwory filmowe"
+      }
+    },
+    "zombie-conflict": {
+      "text": "Przetrwanie najsilniejszych czy zombie kontra ludzie?",
+      "answers": {
+        "survival-of-the-fittest": "Przetrwanie najsilniejszych",
+        "zombies-vs-humans": "Zombie kontra ludzie"
+      }
+    },
+    "play-as-zombies": {
+      "text": "Czy ktoś chce grać zombie?",
+      "answers": { "yes": "Jasne! Móóózgi...", "no": "Nie, wszyscy jesteśmy ludźmi" }
+    },
+    "cthulhu-side": {
+      "text": "Chciałeś kiedyś stanąć po jego stronie?",
+      "answers": {
+        "maybe-a-little": "No, może trochę...",
+        "humanity": "Po stronie Przedwiecznych? Nie! Ludzkość trzyma się razem"
+      }
+    },
+    "investigation-scale": {
+      "text": "Epickie śledztwo czy gra na początek?",
+      "answers": { "epic-investigation": "Chcę epickiego śledztwa!", "gateway-game": "Gra na początek, poproszę" }
+    },
+    "monster-encounter": {
+      "text": "Walka kartami czy tajemnica?",
+      "answers": { "card-combat": "Zmiażdżę cię!", "mystery": "Wolę być detektywem" }
+    },
+
+    "route-building": {
+      "text": "Chcesz gry o budowaniu tras lub sieci połączeń?",
+      "answers": { "yes": "Pociągi i infrastruktura? Jasne!", "no": "Niespecjalnie" }
+    },
+    "route-complexity": {
+      "text": "Jaki poziom złożoności udźwignie Twoja grupa?",
+      "answers": { "low": "Niski", "medium": "Średni", "heavy": "Wysoki" }
+    },
+    "played-ticket-to-ride": {
+      "text": "Grałeś już w Wsiąść do Pociągu (Ticket to Ride)?",
+      "answers": { "yes": "Tak, co jeszcze jest dostępne?", "no": "Jeszcze nie" }
+    },
+    "customizable-difficulty": {
+      "text": "Chcesz móc dostosować poziom trudności?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "trains-or-infrastructure": {
+      "text": "Pociągi czy infrastruktura?",
+      "answers": { "trains": "Pociągi", "infrastructure": "Infrastruktura" }
+    },
+    "stock-market": {
+      "text": "Chcesz też grać na giełdzie?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "civilization-building": {
+      "text": "W takim razie budowanie cywilizacji?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "technology-trees": {
+      "text": "Chcesz grać z drzewkami technologii?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "civilization-complexity": {
+      "text": "Jak złożona ma być gra?",
+      "answers": { "pretty-complex": "Dość złożona", "simpler": "Zostańmy przy czymś prostszym" }
+    },
+    "world-on-map": {
+      "text": "Chcesz widzieć swój świat na mapie?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "cooperative-difficulty": {
+      "text": "Jak trudna ma być gra?",
+      "answers": {
+        "easy": "Łatwa",
+        "medium": "Średnia",
+        "difficult": "Trudna",
+        "very-difficult": "Bardzo trudna"
+      }
+    },
+    "more-than-two-players": {
+      "text": "Więcej niż 2 graczy?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "explorer-or-builder": {
+      "text": "Jesteś odkrywcą czy budowniczym?",
+      "answers": { "explorer": "Odkrywcą", "builder": "Budowniczym" }
+    },
+    "rewrite-history": {
+      "text": "Chcesz napisać historię na nowo?",
+      "answers": { "yes": "Tak – zwłaszcza zimną wojnę", "no": "Nie, wolę zagadki kryminalne" }
+    },
+    "must-be-new": {
+      "text": "Czy to musi być nowa gra?",
+      "answers": {
+        "yes": "Tak, projektanci gier są coraz lepsi",
+        "no": "Nie, klasyka jest klasyką nie bez powodu"
+      }
+    },
+    "development-scale": {
+      "text": "Rozwój na małą czy na wielką skalę?",
+      "answers": { "grand": "Zbuduj mi naród!", "small": "Chcę tylko swój kawałek ziemi" }
+    },
+    "worker-placement-twist": {
+      "text": "Może nowe spojrzenie na rozmieszczanie robotników (worker placement)?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "empire-or-magic": {
+      "text": "Budowanie imperium czy magia?",
+      "answers": { "empire": "Imperium!", "magic": "Magia!" }
+    },
+
+    "tile-placement": {
+      "text": "Lubisz układanie kafelków?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "elections": {
+      "text": "Chcesz mierzyć się z wyborami?",
+      "answers": { "yes": "Tak – po demokratycznemu", "no": "Nie, chcę tylko budować" }
+    },
+    "city-development": {
+      "text": "Budowa od zera czy odnowa miasta?",
+      "answers": { "from-scratch": "Od zera – rozbudujmy je!", "urban-renewal": "Odnowa – posprzątajmy ulice!" }
+    },
+
+    "playing-with-children": {
+      "text": "Czy to dzieci?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "like-animals": {
+      "text": "Czy lubią zwierzęta?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "attention-span": {
+      "text": "Jak długo potrafią się skupić?",
+      "answers": { "long": "Dość długo", "short": "Dość krótko" }
+    },
+    "abstract-game": {
+      "text": "Co powiesz na coś bardziej abstrakcyjnego?",
+      "answers": { "yes": "Jasne", "no": "Nie, dziękuję" }
+    },
+    "scared-of-insects": {
+      "text": "Czy ktoś boi się owadów?",
+      "answers": { "yes": "Może trochę...", "no": "Nie!" }
+    },
+    "hold-grudges": {
+      "text": "Czy chowają urazę?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "like-trains": {
+      "text": "Czy lubią pociągi?",
+      "answers": { "yes": "Tak", "no": "Nie" }
+    },
+    "rolling-dice": {
+      "text": "Co powiesz na rzucanie mnóstwem kości?",
+      "answers": { "yes": "Szczęście, sprzyjaj mi!", "no": "Poproszę czystą strategię" }
+    },
+    "negotiation": {
+      "text": "A negocjacje?",
+      "answers": { "yes": "Uwielbiam negocjować i handlować", "no": "Nie, wolę robić swoje" }
+    }
+  },
+  "games": {
+    "field-commander-series": "Field Commander Series",
+    "thunderbolt-apache-leader": "Thunderbolt: Apache Leader",
+    "space-infantry": "Space Infantry",
+    "risk-legacy": "Risk: Legacy",
+    "memoir-44": "Memoir '44",
+    "battles-of-westeros": "Battles of Westeros",
+    "commands-and-colors-ancients": "Commands & Colors: Ancients",
+    "1812-the-invasion-of-canada": "1812: The Invasion of Canada",
+    "tide-of-iron": "Tide of Iron",
+    "combat-commander-series": "Combat Commander Series",
+    "labyrinth-the-war-on-terror": "Labyrinth: The War on Terror",
+    "fortress-america": "Fortress America",
+    "dust-tactics": "Dust Tactics",
+    "battleship-galaxies": "Battleship Galaxies",
+    "battletech": "Battletech",
+
+    "munchkin": "Munchkin",
+    "claustrophobia": "Claustrophobia",
+    "dungeon-twister-2-prison": "Dungeon Twister 2: Prison",
+    "mice-and-mystics": "Mice & Mystics",
+    "legend-of-drizzt": "Dungeons and Dragons: Legend of Drizzt",
+    "descent-2nd-edition": "Descent: Journeys in the Dark 2nd Edition",
+    "dungeon-run": "Dungeon Run",
+    "dungeon-lords": "Dungeon Lords",
+    "shadows-over-camelot": "Shadows Over Camelot",
+    "mage-knight": "Mage Knight",
+    "tales-of-the-arabian-nights": "Tales of the Arabian Nights",
+    "talisman": "Talisman",
+    "defenders-of-the-realm": "Defenders of the Realm",
+    "lord-of-the-rings-lcg": "Lord of the Rings Living Card Game",
+    "thunderstone-advance": "Thunderstone: Advance",
+    "rune-age": "Rune Age",
+    "war-of-the-ring": "War of the Ring",
+    "dragon-rampage": "Dragon Rampage",
+    "castle-panic": "Castle Panic",
+    "runewars": "Runewars",
+    "small-world": "Small World",
+    "dungeon-petz": "Dungeon Petz",
+    "red-dragon-inn": "Red Dragon Inn",
+    "mage-wars": "Mage Wars",
+
+    "star-wars-lcg": "Star Wars Living Card Game",
+    "star-wars-x-wing": "Star Wars: X-Wing Miniature Game",
+    "star-trek-fleet-captains": "Star Trek: Fleet Captains",
+    "star-trek-expeditions": "Star Trek Expeditions",
+    "battlestar-galactica": "Battlestar Galactica: The Board Game",
+    "twilight-imperium-3rd-edition": "Twilight Imperium: 3rd Edition",
+    "eclipse": "Eclipse",
+    "cosmic-encounter": "Cosmic Encounter",
+    "rex-final-days-of-an-empire": "Rex: Final Days of an Empire",
+    "conquest-of-planet-earth": "Conquest of Planet Earth",
+    "core-worlds": "Core Worlds",
+    "android-netrunner": "Android: Netrunner",
+    "race-for-the-galaxy": "Race for the Galaxy",
+    "dreadball": "Dreadball: The Futuristic Sport Game",
+    "phantom-league": "Phantom League",
+    "space-alert": "Space Alert",
+    "space-cadets": "Space Cadets",
+    "merchant-of-venus": "Merchant of Venus",
+    "galaxy-trucker": "Galaxy Trucker",
+
+    "resident-evil-deckbuilding-game": "Resident Evil Deckbuilding Game",
+    "city-of-horror": "City of Horror",
+    "zombicide": "Zombicide",
+    "last-night-on-earth": "Last Night on Earth",
+    "mansions-of-madness": "Mansions of Madness",
+    "arkham-horror": "Arkham Horror",
+    "elder-sign": "Elder Sign",
+    "nightfall": "Nightfall",
+    "betrayal-at-house-on-the-hill": "Betrayal at House on the Hill",
+
+    "ticket-to-ride": "Ticket to Ride",
+    "chicago-express": "Chicago Express",
+    "steam-rails-to-riches": "Steam: Rails to Riches",
+    "thurn-and-taxis": "Thurn & Taxis",
+    "power-grid": "Power Grid",
+    "18xx-series": "18XX Series",
+    "crayon-rails-games": "Crayon Rails Games",
+    "7-wonders": "7 Wonders",
+    "clash-of-cultures": "Clash of Cultures",
+    "sid-meiers-civilization": "Sid Meier's Civilization: The Board Game",
+    "through-the-ages": "Through the Ages: A Story of Civilization",
+    "forbidden-island": "Forbidden Island",
+    "flash-point-fire-rescue": "Flash Point: Fire Rescue",
+    "pandemic": "Pandemic",
+    "ghost-stories": "Ghost Stories",
+    "lost-cities": "Lost Cities",
+    "agricola-all-creatures-big-and-small": "Agricola: All Creatures Big & Small",
+    "twilight-struggle": "Twilight Struggle",
+    "mr-jack": "Mr. Jack",
+    "dominion": "Dominion",
+    "st-petersburg": "St. Petersburg",
+    "puerto-rico": "Puerto Rico",
+    "agricola": "Agricola",
+    "tzolkin-the-mayan-calendar": "Tzolk'in: The Mayan Calendar",
+    "kingdom-builder": "Kingdom Builder",
+    "seasons": "Seasons",
+
+    "urban-sprawl": "Urban Sprawl",
+    "suburbia": "Suburbia",
+    "urbanization": "Urbanization",
+    "urbania": "Urbania",
+
+    "zooloretto": "Zooloretto",
+    "hey-thats-my-fish": "Hey! That's My Fish",
+    "river-dragons": "River Dragons",
+    "ingenious": "Ingenious",
+    "hive": "Hive",
+    "survive-escape-from-atlantis": "Survive: Escape from Atlantis",
+    "carcassonne": "Carcassonne",
+    "settlers-of-catan": "Settlers of Catan",
+    "stone-age": "Stone Age"
+  }
+}
